@@ -45,7 +45,9 @@ The app should feel like a modern native mobile application for both iPhone and 
 16. [Initial Database Schema and Migration Plan](15_Initial_Database_Schema_And_Migration_Plan.md)
 17. [Starter Recipe Seed Set](16_Starter_Recipe_Seed_Set.md)
 18. [Implementation Plan Seed Prompt](17_Implementation_Plan_Seed_Prompt.md)
-19. [Architecture Decision Records](adr/README.md)
+19. [Copilot Agent Guardrails](18_Copilot_Agent_Guardrails.md)
+20. [Mobile Implementation Plan](19_Mobile_Implementation_Plan.md)
+21. [Architecture Decision Records](adr/README.md)
 
 ## Relationship to `web-app-docs`
 
@@ -76,4 +78,4 @@ Supersede these web MVP assumptions:
 
 The active `docs/` set now contains the preserved mobile-relevant product, architecture, data model, ADR, starter recipe, and implementation planning decisions. The `web-app-docs` folder is no longer required as an implementation source of truth and can be archived or deleted once any desired historical backup has been made.
 
-The red-team seed prompt files remain in this folder as review artifacts. They are not implementation requirements.
+The red-team seed prompt files remain in this folder as review artifacts. They are not implementation requirements. The implementation seed prompt remains as a planning artifact; the active implementation plan and agent guardrails are the implementation handoff documents.
